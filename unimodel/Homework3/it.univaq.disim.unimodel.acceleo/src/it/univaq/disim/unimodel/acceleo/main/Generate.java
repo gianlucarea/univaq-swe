@@ -22,7 +22,12 @@ import org.eclipse.emf.common.util.BasicMonitor;
 import org.eclipse.emf.common.util.Monitor;
 import org.eclipse.emf.common.util.URI;
 import org.eclipse.emf.ecore.EObject;
+import org.eclipse.emf.ecore.EPackage;
+import org.eclipse.emf.ecore.resource.Resource;
 import org.eclipse.emf.ecore.resource.ResourceSet;
+import org.eclipse.emf.ecore.xmi.impl.XMIResourceFactoryImpl;
+import unimodel.UnimodelPackage;
+
 
 /**
  * Entry point of the 'Generate' generation module.
@@ -379,12 +384,12 @@ public class Generate extends AbstractAcceleoGenerator {
      * 
      * @param resourceSet
      *            The resource set which registry has to be updated.
-     * @generated
+     * 
      */
     @Override
     public void registerResourceFactories(ResourceSet resourceSet) {
-        super.registerResourceFactories(resourceSet);
-        /*
+    	EPackage.Registry.INSTANCE.put(UnimodelPackage.eNS_URI, UnimodelPackage.eINSTANCE);
+    	Resource.Factory.Registry.INSTANCE.getExtensionToFactoryMap().put(".xmi", new XMIResourceFactoryImpl());        /*
          * If you want to change the content of this method, do NOT forget to change the "@generated"
          * tag in the Javadoc of this method to "@generated NOT". Without this new tag, any compilation
          * of the Acceleo module with the main template that has caused the creation of this class will
