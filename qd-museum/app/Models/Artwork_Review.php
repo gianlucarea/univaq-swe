@@ -39,4 +39,12 @@ class Artwork_Review extends Model
     protected $casts = [
         'review_date' => 'datetime',
     ];
+
+    public function artwork(){
+        return $this->belongsTo(Artwork::class);
+    }
+
+    public function user(){
+        return $this->belongsTo(User::class);
+    }
 }
