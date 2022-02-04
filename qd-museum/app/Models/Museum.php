@@ -43,5 +43,13 @@ class Museum extends Model
     public function ticket(){
         return $this->hasMany(Ticket::class);
     }
+
+    public function museum_tag(){
+        return $this->hasMany(Museum_Tag::class);
+    }
+
+    public function user(){
+        return $this->hasMany(User::class);
+    }
 }
 
