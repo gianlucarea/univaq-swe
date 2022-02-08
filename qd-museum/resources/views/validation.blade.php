@@ -1,8 +1,8 @@
 <body>
     <div class="container">
         <div class="row" style="margin-bottom: 1%">
-            <a class="navbar-brand" href="{{ url('/ticketValidator') }}">
-                Return to QrCode Validator
+            <a class="navbar-brand" href="{{ url('/home') }}">
+                Return to home
             </a>
         </div>
         <div class="row" style="margin-bottom: 1%">
