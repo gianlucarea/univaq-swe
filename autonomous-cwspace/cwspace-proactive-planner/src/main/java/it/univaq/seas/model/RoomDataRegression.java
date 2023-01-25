@@ -1,6 +1,7 @@
 package it.univaq.seas.model;
 
 import java.util.List;
+
 /**
  * @author gianlucarea
  */
