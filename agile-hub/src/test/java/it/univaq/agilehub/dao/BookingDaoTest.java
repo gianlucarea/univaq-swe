@@ -2,17 +2,13 @@ package it.univaq.agilehub.dao;
 
 import it.univaq.agilehub.model.Booking;
 import it.univaq.agilehub.model.Sport;
-import it.univaq.agilehub.model.TimeSlot;
-import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestInstance;
 
-import javax.management.InvalidAttributeValueException;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.sql.Connection;
-import java.sql.PreparedStatement;
 import java.sql.SQLException;
 import java.time.LocalDate;
 import java.util.Scanner;
@@ -22,7 +18,6 @@ import static org.junit.jupiter.api.Assertions.*;
 public class BookingDaoTest {
 
     private static final DaoFactory daoFactory = new DaoFactory();
-
     BookingDao bookingDao = new BookingDaoImpl();
     Connection connection;
 
