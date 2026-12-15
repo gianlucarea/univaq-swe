@@ -1,32 +1,37 @@
-# Aule-Web
-University Project for the course of Advanced Web Developing at the University of L'Aquila for the Master's Degree in Advanced Software Engineering.
+# Aule Web
 
-## Description
-The project is a classroom time managment web application that use Rest API and a SQL DB for storing information. The frontend was done with HTML5 , CSS , JQuery. We used jasypt to encrypt passwords of the users. 
+Classroom timetable management web application. Project for *Advanced Web Development* at the University of L'Aquila (UnivAQ).
 
-## Getting Started
- 1. Download the repository
- 2. Install Apache Tomcat
- 3. Install DBMS server (XAMPP, MAMP, ecc)
- 4. Run the Java Program
- 5. Test the API using any chosen tool (Postman, Insomnia, ecc) 
- 
-### Dependencies
+## About
 
-- JDK 8+ 
-- JAX-RS
-- SQL Database (MySQL is suggested)
+The application manages classroom time slots. It exposes a REST API and stores its data in a SQL database. The project was delivered as the final exam.
 
-## Help
-For any problem you can contact us.
+## Tech stack
+
+- Java (JAX-RS), Maven, WAR packaging on Apache Tomcat
+- MySQL (suggested)
+- HTML5, CSS, jQuery on the frontend
+- jasypt to encrypt user passwords
+
+## Getting started
+
+### Prerequisites
+
+- JDK 14 or newer
+- Apache Tomcat
+- A DBMS server such as XAMPP or MAMP (MySQL is suggested)
+
+### Run
+
+1. Set up the database with the scripts in `setup_files/` (`Init.sql` and the sample CSV files).
+2. Deploy the project on Tomcat.
+3. Test the API with any HTTP client, for example Postman or Insomnia.
 
 ## Authors
 
-- Gianluca Rea - [gianlucarea](https://gianlucarea.github.io)
-- Agostino D'Agostino . [Ago95Dev](https://github.com/Ago95Dev)
-## Version History
-- Final
-    * The project was delivered as the final exam of the course
+- [Gianluca Rea](https://github.com/gianlucarea)
+- [Agostino D'Agostino](https://github.com/Ago95Dev)
 
 ## License
-This project is licensed under the MIT License - see the LICENSE.md file for details
+
+MIT, see [LICENSE](LICENSE).

@@ -1,47 +1,49 @@
-# business-process-development
-University Project for the course of Business Process Development at the University of L'Aquila for the Master's Degree in Advanced Software Engineering.
+# Business Process Development
 
-## Description
-The project consists of a Camunda Application with the Logic implemented in Java. It simulates the Message Exachange as a Choreografy between entities about the registration of a new Farm. 
+Camunda choreography for the registration of a new farm. Project for *Business Process Development* at the University of L'Aquila (UnivAQ).
 
-## Getting Started
+## About
 
-### Dependencies
+The project is a Camunda application with its logic implemented in Java. It simulates a message exchange, modelled as a choreography, between the entities involved in registering a new farm. The project was delivered as the final exam.
 
-- Apache Tomcat 8.5.12 
+## Tech stack
+
+- Java, Maven
+- Camunda (BPMN)
+- Apache Tomcat 8.5.12
+
+## Getting started
+
+### Prerequisites
+
+- Apache Tomcat 8.5.12
 - Camunda Modeler
 - Eclipse Neon 4.6.3
 
-### Installing
-1. Run git clone for this repository
-2. Import all the folders as Maven projects.
-3. Maven clean and Update on all projects
-4. Maven Build on LocalHealthcareCompany, RegistryOffice, User, Veterinary
-5. Define the server and add the Municipaly and Veterinary Regional Register Jars using the add/remove defined in Eclipse
-6. Change the port of the server as:
-    - Tomcat Admin Port : 6005
-    - Http/1.1 : 6060
-    - AJP/1.3 : 6009
+### Install
 
+1. Import all the folders as Maven projects.
+2. Run Maven clean and update on all projects.
+3. Run Maven build on `LocalHealthcareCompany`, `RegistryOffice`, `User` and `Veterinary`.
+4. Define the server and add the Municipality and Veterinary Regional Register JARs with *Add and Remove* in Eclipse.
+5. Change the server ports:
+    - Tomcat admin port: 6005
+    - HTTP/1.1: 6060
+    - AJP/1.3: 6009
 
-### Executing program
-1. Run as Java Application LocalHealthcareCompany, RegistryOffice, User, Veterinary
-2. Open /User/User/src/main/resources/User.bpmn using Camunda
-3. Change Deploy port of Camunda Modeler to 7060 and then deploy
-4. Start instance in Camunda Modeler
-5. Check The Process in the Camunda Dashboard
+### Run
+
+1. Run `LocalHealthcareCompany`, `RegistryOffice`, `User` and `Veterinary` as Java applications.
+2. Open `User/User/src/main/resources/User.bpmn` in Camunda Modeler.
+3. Set the Camunda Modeler deploy port to 7060 and deploy.
+4. Start an instance in Camunda Modeler.
+5. Check the process in the Camunda dashboard.
 
 ## Authors
-- Gianluca Rea - [gianlucarea](https://gianlucarea.github.io)
-- Michele Intrevado - [micheleintrevado](https://github.com/micheleintrevado)
 
-
-## Version History
-
-- Final
-    * The project was delivered as the final exam of the cours
-
+- [Gianluca Rea](https://github.com/gianlucarea)
+- [Michele Intrevado](https://github.com/micheleintrevado)
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE.md file for details
+MIT, see [LICENSE](LICENSE).

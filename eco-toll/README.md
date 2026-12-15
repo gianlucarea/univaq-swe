@@ -1,13 +1,27 @@
-# EcoToll
-EcoToll is a project for the Object Oriented Software Design course at @Univaq
-### Info:
-Prototype for the exam "Object Oriented Software Design" 2019 - 2020. 
+# Eco Toll
 
-#### Tech stack:
-The project has been built using **Java** on the backend and **Javafx** for the frontend. **MySQL** is the DBMS of choice.
-#### Contributors:
-| Nome             | Email                              |
-| ---------------- | ---------------------------------- |
-| Gianluca Rea     | gianluca.rea@student.univaq.it     |
-| Daniele  Fossemò | daniele.fossemo@student.univaq.it  |
-| Davide   Ricci   | davide.ricci@student.univaq.it     |
+Motorway toll management desktop application. Prototype for the *Object Oriented Software Design* exam (2019-2020) at the University of L'Aquila (UnivAQ).
+
+## Tech stack
+
+- Java 9, Maven
+- JavaFX
+- MySQL
+
+## Getting started
+
+The project lives in `EcoTollFx/`.
+
+1. Create the database in MySQL with the scripts in `EcoTollFx/db/`: run `CreateTable.sql` (it creates `ecoTollDatabase`), then `insert.sql`. `Dump database.sql` is a full dump.
+2. Import `EcoTollFx` as a Maven project and run it. The application connects to `jdbc:mysql://localhost:3306/ecotolldatabase`.
+
+## Documentation
+
+- ER and relational schemas: `EcoTollFx/db/`
+- Javadoc: `EcoTollFx/javadoc/`
+
+## Authors
+
+- [Gianluca Rea](https://github.com/gianlucarea)
+- [Daniele Fossemò](https://github.com/DanieleF198)
+- Davide Ricci

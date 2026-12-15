@@ -1,39 +1,46 @@
-# agile-hub
-University Project for the course of Agile Developing Methodologies at the University of L'Aquila for the Master's Degree in Advanced Software Engineering.
+# Agile Hub
 
-## Description
-The project consists of an application made for a sporting centre. The centre can have different sports and kinds of pitch which user can book for themselves and their friends. The user can also book a sports teacher. During the course development, we divided the tasks based on spring and created working deliverables.
+Sports-centre booking application. Project for *Agile Programming Methodologies* at the University of L'Aquila (UnivAQ).
 
-## Getting Started
+## About
 
-### Dependencies
+The application is built for a sports centre with several sports and kinds of pitch. Users can book a pitch for themselves and their friends, and they can also book a sports teacher.
 
-- Maven
+The course was run in sprints, and each sprint produced a working deliverable. The project was delivered as the final exam.
+
+## Tech stack
+
+- Java 17, Maven
+- MySQL
+
+## Getting started
+
+### Prerequisites
+
 - JDK 17
-- SQL Server
+- Maven
+- MySQL server
 
-### Execution
-1. Import the project as a Maven project
-2. Import the MySQL database in the server. You can use the file Testing_DB.sql that can be found under resources/
-3. Go to the utility.java class under the utility package and insert your database root username and password.
-4. You can run the application and try it out.
+### Run
 
-### Testing
-1. Import the Test MySQL database in the server. You can use the file Production\_DB.sql that can be found under SQL\_FILES/
-2. Go to the DaoFactory.java class under the dao package and insert your database root username and password inside the readScript() method.
-3. You can run the now run the test.
+1. Import the project as a Maven project.
+2. Import the database into MySQL with `src/main/resources/Testing_DB.sql`.
+3. Set your database username and password in `src/main/java/it/univaq/agilehub/utility/Utility.java`.
+4. Run the application.
+
+### Test
+
+1. Import the test database into MySQL with `SQL_files/Production_DB.sql`.
+2. Set your database username and password in the `readScript()` method of `src/main/java/it/univaq/agilehub/dao/DaoFactory.java`.
+3. Run the tests.
 
 ## Authors
-- Gianluca Rea - [gianlucarea](https://gianlucarea.github.io)
-- Francesco Falone - [FrancescoFalone01](https://github.com/FrancescoFalone01)
-- Antonio Devastatore Ranaldi -  [Odradek9](https://github.com/Odradek9)
-- Usama Labzouzi - [usama-lb](https://github.com/usama-lb)
 
-## Version History
-
-- Final
-    * The project was delivered as the final exam of the course
+- [Gianluca Rea](https://github.com/gianlucarea)
+- [Francesco Falone](https://github.com/FrancescoFalone01)
+- [Antonio Devastatore Ranaldi](https://github.com/Odradek9)
+- [Usama Labzouzi](https://github.com/usama-lb)
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE.md file for details
+MIT, see [LICENSE](LICENSE).

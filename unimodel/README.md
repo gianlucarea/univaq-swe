@@ -1,45 +1,32 @@
 # Unimodel
-University Project for the course of Model Driven Engineering at the University of L'Aquila for the Master's Degree in Advanced Software Engineering.
 
-## Description
-The project is a collection of homework where we used model-driven tools and techniques to model a University.
-In the first homework, we defined a concept and an editor for each of the metaclasses presented previously.
-In the second homework, we defined our metamodel and added constraints, operations and derivated fields to it. We also represented two models of Universities.
-In the third homework, we performed two model transformation techniques. The transformations were the model-to-model transformation and model to text.
-We divided the fourth homework into two parts. In the first half, we have created a XTextlanguage for our metamodel
-defined in the second homework. In the second part, we have made a straightforward graphical editor
-to visualize and edit the domain.
-For futher details look at the Report.pdf
+Model-driven modelling of a university. Project for *Model Driven Engineering* at the University of L'Aquila (UnivAQ).
 
-## Getting Started
+## About
 
-### Dependencies
+The project is a collection of four homework assignments that use model-driven tools and techniques to model a university. The project was delivered as the final exam. For the details, read [Report.pdf](Report.pdf).
 
-- Homework 1
-    * Jetbrains MPS
-- Homework 2
-    * Eclipse
-    * EMF
-    * OCL
-- Homework 3
-    * Eclipse
-    * EMF
-    * ATL
-    * Acceleo
-- Homework 4
-    * Eclipse
-    * XText
-    * Sirius
+| Homework | Content |
+| --- | --- |
+| 1 | A concept and an editor for each of the metaclasses presented in the course. |
+| 2 | A metamodel with constraints, operations and derived fields, plus two university models. |
+| 3 | Two model transformations: model-to-model and model-to-text. |
+| 4 | An Xtext language for the metamodel of homework 2, and a graphical editor to visualise and edit the domain. |
+
+## Tech stack
+
+| Homework | Tools |
+| --- | --- |
+| 1 | JetBrains MPS |
+| 2 | Eclipse, EMF, OCL |
+| 3 | Eclipse, EMF, ATL, Acceleo |
+| 4 | Eclipse, Xtext, Sirius |
 
 ## Authors
 
-- Gianluca Rea [@gianlucarea](https://gianlucarea.github.io)
-- Pietro Ciammaricone [@Nazgot](https://github.com/Nazgot)
-
-## Version History
-
-* Final
-    * The project was delivered as the final exam of the course
+- [Gianluca Rea](https://github.com/gianlucarea)
+- [Pietro Ciammaricone](https://github.com/Nazgot)
 
 ## License
-This project is licensed under the MIT License - see the LICENSE.md file for details
+
+MIT, see [LICENSE](LICENSE).

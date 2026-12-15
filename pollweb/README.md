@@ -1,19 +1,30 @@
 # Pollweb
-Pollweb is a project for the Web Engineering course at @Univaq
 
-### Info:
-Pollweb is an survey web application for everyone .
+Survey web application. Project for *Web Engineering* at the University of L'Aquila (UnivAQ).
 
-The survey system is nealry complete and you can found the ER schema inside the Doc folder.
-For any question you can contact us. 
+## About
 
-#### Tech stack:
-The project has been built using **Java** (Servlets) on the backend. **MySQL** is the DBMS of choice.
-The frontend was done with HTML5 , CSS , JQuery. We used jasypt to encrypt passwords of the users. 
+Pollweb is a survey web application open to everyone. The survey system is nearly complete.
 
-#### Contributors:
+## Tech stack
 
-| Nome                | Email                                  |
-| ------------------- | -------------------------------------- |
-| Gianluca Rea        | gianluca.rea@student.univaq.it         |
-| Alessandro D'Orazio | alessandro.dorazio2@student.univaq.it  |
+- Java (Servlets), Maven, WAR packaging
+- MySQL
+- HTML5, CSS, jQuery on the frontend
+- jasypt to encrypt user passwords
+
+## Getting started
+
+The project lives in `pollweb/`.
+
+1. Create the database with `pollweb/sql/createDatabaseTables.sql`, then fill it with `pollweb/sql/seeder.sql`.
+2. Import `pollweb` as a Maven project and deploy it on a servlet container such as Tomcat.
+
+## Documentation
+
+The project documentation is in [docs/](docs/).
+
+## Authors
+
+- [Gianluca Rea](https://github.com/gianlucarea)
+- Alessandro D'Orazio

@@ -1,89 +1,69 @@
-# Application
-## About the project
-This repo is for the *Service Oriented Software Engineering* course project Application. 
+# SOSE Android Application
 
-University of L'Aquila.
+Android app to search, rate and review films and TV series. Project for *Service Oriented Software Engineering* (SOSE) at the University of L'Aquila (UnivAQ).
 
-## Getting Started
-This application consists of an android app and will interact with the servers at https://github.com/federix98/SOSE_Project.git .
+## About
+
+The Android app interacts with the servers of the [SOSE_Project](https://github.com/federix98/SOSE_Project) repository. The app is built with Android Studio, and the servers run on Apache Tomcat.
+
+## Tech stack
+
+- Android (Gradle, min SDK 23, target SDK 32)
+- Java services from SOSE_Project on Apache Tomcat 8.5.81
+- Nginx
+- [IMDb API](https://imdb-api.com/)
+
+## Getting started
 
 ### Prerequisites
-In order to run this project, be sure that you have installed:
-For the SOSE_Project
-- Apache Tomcat (Tested with version 8.5.81) 
-- Java and JAVA_HOME set
+
+For the servers (SOSE_Project):
+
+- Apache Tomcat (tested with 8.5.81)
+- Java, with `JAVA_HOME` set
 - Eclipse IDE for Enterprise Java Developers
 - Nginx
-For the Application
+
+For the app:
+
 - Android Studio
 
+### Run the servers
 
-### Installation
+1. Get a free API key at <https://imdb-api.com/>.
+2. Clone the server repository:
 
-To try the application follow these steps:
-For the SOSE Project
-1. Get a free API Key at [https://imdb-api.com/](https://imdb-api.com/)
-2. Clone the repo
-   
    ```sh
    git clone https://github.com/federix98/SOSE_Project.git
    ```
-3. Enter your API in `FilmSearchProsumer/src/main/java/it/univaq/disim/sose/search/SearchImpl.java`
-   
+
+3. Enter your API key in `FilmSearchProsumer/src/main/java/it/univaq/disim/sose/search/SearchImpl.java`:
+
    ```java
    private String API_KEY = "ENTER YOUR API";
    ```
 
-   and in `FilmDetailsProsumer/src/main/java/it/univaq/disim/sose/filmdetails/data/IMDBRestClient.java`
+   and in `FilmDetailsProsumer/src/main/java/it/univaq/disim/sose/filmdetails/data/IMDBRestClient.java`:
 
    ```java
    private static final String APIKey = "ENTER YOUR API";
    ```
-4. Open Eclipse IDE, create a new Tomcat instance and run all the services:
-   1. AuthService
-   2. FilmDetailsProsumer
-   3. FilmDetailsAggregator
-   4. FilmSearchProsumer
-   5. RatingUpdaterRESTService
-   6. ReviewDataService
-   7. ReviewEditorProsumer
 
-For the android application
-5. Clone Android application Repo
-   
-   ```sh
-   git clone https://github.com/GianlucaRea/Application
-   ```
-6. Import the Application in the Android Studio Project
-7. Set up a Android Device Simulator
-    1. Size 5.0"
-    2. Resolution 1080x1920
-    3. Density xxhdpi
+4. In Eclipse, create a new Tomcat instance and run all the services: `AuthService`, `FilmDetailsProsumer`, `FilmDetailsAggregator`, `FilmSearchProsumer`, `RatingUpdaterRESTService`, `ReviewDataService` and `ReviewEditorProsumer`.
+
+### Run the app
+
+1. Import this project in Android Studio.
+2. Set up an Android emulator (5.0", 1080x1920, xxhdpi).
+3. Run the app.
 
 ## Usage
 
-Opening the android application you can search for movies and tv series and you can open it. Clicking on one result, you will be redirected thru the details page in which you'll see all the film metadata, the averages of the ratings, the summary global score and the reviews of that film.
-You can also sign up and sign in and you can rate and write a review for a movie or tv series.
+Search for films and TV series and open a result to see its details: the film metadata, the average ratings, the global summary score and the reviews. You can also sign up, sign in, rate a title and write a review.
 
-<!-- CONTRIBUTING -->
-## Contributing
+## Authors
 
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-Don't forget to give the project a star! Thanks again!
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## Contact
-This project has been realized for educational purposes.
-
-Authors profiles:
-- https://github.com/Scholastiqueuwizeyimana
-- https://github.com/GianlucaRea
-- https://github.com/alessandrodimatteo97
-- https://github.com/federix98
+- [Gianluca Rea](https://github.com/gianlucarea)
+- [Scholastiqueuwizeyimana](https://github.com/Scholastiqueuwizeyimana)
+- [alessandrodimatteo97](https://github.com/alessandrodimatteo97)
+- [federix98](https://github.com/federix98)

@@ -1,38 +1,40 @@
-# QuacktheDuck
-QuacktheDuck is a project for the Software Engineering course at @Univaq
-### Info:
-Prototype for the exam "Software Engineering" 2019 - 2020. 
+# Quack the Duck
 
-#### Tech stack:
-The project has been built using **Laravel** on the backend and **Vue** for the frontend. **MySQL** is the DBMS of choice.
-#### Contributors:
-Name of the group: **QuackTheDuck**
+Document sharing platform with a points system. Prototype for the *Software Engineering* exam (2019-2020) at the University of L'Aquila (UnivAQ).
 
-| Nome             | Email                              |
-| ---------------- | ---------------------------------- |
-| Gianluca Rea     | gianluca.rea@student.univaq.it     |
-| Daniele  Fossemò | daniele.fossemo@student.univaq.it  |
-| Davide   Ricci   | davide.ricci@student.univaq.it     |
+## About
 
+Users upload documents and post reviews, and they earn points for both. The group name was *Quack the Duck*.
 
+## Tech stack
 
-### API Postman Documentation
+- Laravel (PHP) backend with a REST API
+- Vue frontend
+- MySQL
 
-Api documentation can be found at [this](https://documenter.getpostman.com/view/9791093/SWEE1ag7?version=latest) link.
+## Getting started
 
+The Laravel project lives in `Project/`. The Vue frontend calls the API at `http://localhost/quack-the-duck/Project/public/api`, so serve this folder under that path (for example in the XAMPP `htdocs` folder).
 
+## Documentation
 
-### Demo
+- API documentation: [Postman](https://documenter.getpostman.com/view/9791093/SWEE1ag7?version=latest)
+- Project documentation and work log: [Doc/](Doc/)
 
-Here are some small demo video of the prototype of this Project.
-A better quality of the videos shown below is in the Doc Folder.
+## Demo
 
-#### Upload of a Document with points earned by the uploader:
+Upload of a document, with points earned by the uploader:
 
-![](https://media.giphy.com/media/eguzBM8pUKYx6bPGDj/giphy.gif)
+![Document upload demo](https://media.giphy.com/media/eguzBM8pUKYx6bPGDj/giphy.gif)
 
-#### Post of a Review with points earned by the uploader:
+Post of a review, with points earned by the uploader:
 
-![](https://media.giphy.com/media/RLmqrc3dKwSFuBScA3/giphy.gif)
+![Review demo](https://media.giphy.com/media/RLmqrc3dKwSFuBScA3/giphy.gif)
 
+Higher quality videos are in [Doc/](Doc/).
 
+## Authors
+
+- [Gianluca Rea](https://github.com/gianlucarea)
+- [Daniele Fossemò](https://github.com/DanieleF198)
+- Davide Ricci
