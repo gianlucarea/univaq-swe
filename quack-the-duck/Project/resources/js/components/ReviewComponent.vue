@@ -26,7 +26,7 @@
 <script>
     export default {
         mounted() {
-            axios.get('http://localhost/QuacktheDuck/Project/public/api/reviews').then( response => (this.reviews = response.data ) )
+            axios.get('http://localhost/quack-the-duck/Project/public/api/reviews').then( response => (this.reviews = response.data ) )
         },
 
         data() {
@@ -45,7 +45,7 @@
         methods: {
             say: function (event) {
                 if (event) {
-                    axios.post('http://localhost/QuacktheDuck/Project/public/api/reviews', {
+                    axios.post('http://localhost/quack-the-duck/Project/public/api/reviews', {
                         id_review_by_user: this.newReview.reviewUserId,
                         id_document_reviewed: this.newReview.reviewDocId,
                         stars_number: this.newReview.reviewStar,

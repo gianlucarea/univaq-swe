@@ -6,7 +6,7 @@
     export default {
         mounted() {
             return {
-                axios.get('http://localhost/QuacktheDuck/Project/public/api/documents').then( response => (this.input = response ) ),
+                axios.get('http://localhost/quack-the-duck/Project/public/api/documents').then( response => (this.input = response ) ),
             }
         },
         data() {

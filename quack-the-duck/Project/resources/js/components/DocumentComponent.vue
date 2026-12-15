@@ -28,7 +28,7 @@
 <script>
     export default {
         mounted() {
-            axios.get('http://localhost/QuacktheDuck/Project/public/api/documents').then( response => (this.docs = response.data ) )
+            axios.get('http://localhost/quack-the-duck/Project/public/api/documents').then( response => (this.docs = response.data ) )
         },
 
         data() {
@@ -48,7 +48,7 @@
         methods: {
             say: function (event) {
                 if (event) {
-                    axios.post('http://localhost/QuacktheDuck/Project/public/api/documents', {
+                    axios.post('http://localhost/quack-the-duck/Project/public/api/documents', {
                         id_user_document: this.newDoc.docUserId,
                         title: this.newDoc.docTitle,
                         university: this.newDoc.docUniversity,

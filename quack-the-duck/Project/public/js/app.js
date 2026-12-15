@@ -1939,7 +1939,7 @@ __webpack_require__.r(__webpack_exports__);
   mounted: function mounted() {
     var _this = this;
 
-    axios.get('http://localhost/QuacktheDuck/Project/public/api/documents').then(function (response) {
+    axios.get('http://localhost/quack-the-duck/Project/public/api/documents').then(function (response) {
       return _this.docs = response.data;
     });
   },
@@ -1958,7 +1958,7 @@ __webpack_require__.r(__webpack_exports__);
   methods: {
     say: function say(event) {
       if (event) {
-        axios.post('http://localhost/QuacktheDuck/Project/public/api/documents', {
+        axios.post('http://localhost/quack-the-duck/Project/public/api/documents', {
           id_user_document: this.newDoc.docUserId,
           title: this.newDoc.docTitle,
           university: this.newDoc.docUniversity,
@@ -2014,7 +2014,7 @@ __webpack_require__.r(__webpack_exports__);
   mounted: function mounted() {
     var _this = this;
 
-    axios.get('http://localhost/QuacktheDuck/Project/public/api/reviews').then(function (response) {
+    axios.get('http://localhost/quack-the-duck/Project/public/api/reviews').then(function (response) {
       return _this.reviews = response.data;
     });
   },
@@ -2031,7 +2031,7 @@ __webpack_require__.r(__webpack_exports__);
   methods: {
     say: function say(event) {
       if (event) {
-        axios.post('http://localhost/QuacktheDuck/Project/public/api/reviews', {
+        axios.post('http://localhost/quack-the-duck/Project/public/api/reviews', {
           id_review_by_user: this.newReview.reviewUserId,
           id_document_reviewed: this.newReview.reviewDocId,
           stars_number: this.newReview.reviewStar
