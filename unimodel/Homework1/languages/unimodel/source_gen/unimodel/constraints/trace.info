@@ -1,0 +1,945 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
+  <root>
+    <file name="ConstraintsAspectDescriptor.java">
+      <unit at="10,0,20,0" name="unimodel.constraints.ConstraintsAspectDescriptor" />
+    </file>
+    <file name="GeneratedFeedbackAspectConstraints.java">
+      <unit at="10,0,17,0" name="unimodel.constraints.GeneratedFeedbackAspectConstraints" />
+    </file>
+    <file name="GeneratedRulesConstraintsAspect.java">
+      <unit at="14,0,46,0" name="unimodel.constraints.GeneratedRulesConstraintsAspect" />
+    </file>
+  </root>
+  <root nodeRef="r:18f26838-7640-4eda-91b6-ad750b54a45f(unimodel.constraints)/342464601220395622">
+    <file name="Address_ConstraintRules.java">
+      <node id="342464601220395622" at="23,0,24,0" concept="3" trace="CONCEPT" />
+      <node id="342464601220395635" at="25,0,26,0" concept="3" trace="check_id342464601220395635" />
+      <node id="342464601220595591" at="26,0,27,0" concept="3" trace="check_id342464601220595591" />
+      <node id="342464601220607542" at="27,0,28,0" concept="3" trace="check_id342464601220607542" />
+      <node id="342464601220616541" at="28,0,29,0" concept="3" trace="check_id342464601220616541" />
+      <node id="342464601220624942" at="29,0,30,0" concept="3" trace="check_id342464601220624942" />
+      <node id="5676955340386764998" at="30,0,31,0" concept="3" trace="check_id5676955340386764998" />
+      <node id="5676955340386781187" at="31,0,32,0" concept="3" trace="check_id5676955340386781187" />
+      <node id="5676955340386792831" at="32,0,33,0" concept="3" trace="check_id5676955340386792831" />
+      <node id="342464601220395622" at="34,0,35,0" concept="3" trace="RULES" />
+      <node id="342464601220395622" at="38,43,39,17" concept="2" />
+      <node id="342464601220395635" at="43,0,44,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="342464601220395635" at="44,0,45,0" concept="3" trace="ID_Only_Letters_Country" />
+      <node id="342464601220395635" at="46,40,47,97" concept="4" />
+      <node id="342464601220395635" at="51,63,52,110" concept="2" />
+      <node id="342464601220395635" at="56,67,57,18" concept="2" />
+      <node id="342464601220595591" at="62,0,63,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="342464601220595591" at="63,0,64,0" concept="3" trace="ID_Only_Letters_State" />
+      <node id="342464601220595591" at="65,38,66,95" concept="4" />
+      <node id="342464601220595591" at="70,63,71,108" concept="2" />
+      <node id="342464601220595591" at="75,67,76,18" concept="2" />
+      <node id="342464601220607542" at="81,0,82,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="342464601220607542" at="82,0,83,0" concept="3" trace="ID_Only_Letters_City" />
+      <node id="342464601220607542" at="84,37,85,94" concept="4" />
+      <node id="342464601220607542" at="89,63,90,107" concept="2" />
+      <node id="342464601220607542" at="94,67,95,18" concept="2" />
+      <node id="342464601220616541" at="100,0,101,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="342464601220616541" at="101,0,102,0" concept="3" trace="ID_Post_Code_Only_Digits" />
+      <node id="342464601220616541" at="103,41,104,98" concept="4" />
+      <node id="342464601220616541" at="108,63,109,107" concept="2" />
+      <node id="342464601220616541" at="113,67,114,18" concept="2" />
+      <node id="342464601220624942" at="119,0,120,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="342464601220624942" at="120,0,121,0" concept="3" trace="ID_Post_Code_Length" />
+      <node id="342464601220624942" at="122,36,123,93" concept="4" />
+      <node id="342464601220624942" at="127,63,128,103" concept="2" />
+      <node id="342464601220624942" at="132,67,133,18" concept="2" />
+      <node id="5676955340386764998" at="138,0,139,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="5676955340386764998" at="139,0,140,0" concept="3" trace="ID_Phone_Length" />
+      <node id="5676955340386764998" at="141,32,142,89" concept="4" />
+      <node id="5676955340386764998" at="146,63,147,107" concept="2" />
+      <node id="5676955340386764998" at="151,67,152,18" concept="2" />
+      <node id="5676955340386781187" at="157,0,158,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="5676955340386781187" at="158,0,159,0" concept="3" trace="ID_Phone_Regex" />
+      <node id="5676955340386781187" at="160,31,161,88" concept="4" />
+      <node id="5676955340386781187" at="165,63,166,110" concept="2" />
+      <node id="5676955340386781187" at="170,67,171,18" concept="2" />
+      <node id="5676955340386792831" at="176,0,177,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="5676955340386792831" at="177,0,178,0" concept="3" trace="ID_Id_positive" />
+      <node id="5676955340386792831" at="179,31,180,88" concept="4" />
+      <node id="5676955340386792831" at="184,63,185,88" concept="2" />
+      <node id="5676955340386792831" at="189,67,190,18" concept="2" />
+      <node id="342464601220395622" at="194,41,195,19" concept="4" />
+      <node id="342464601220395622" at="199,0,200,0" concept="3" trace="country$N3rs" />
+      <node id="342464601220395622" at="200,0,201,0" concept="3" trace="state$N8ON" />
+      <node id="342464601220395622" at="201,0,202,0" concept="3" trace="city$N9xQ" />
+      <node id="342464601220395622" at="202,0,203,0" concept="3" trace="post_code$NatU" />
+      <node id="342464601220395622" at="203,0,204,0" concept="3" trace="phone_number$M3$J" />
+      <node id="342464601220395622" at="204,0,205,0" concept="3" trace="id$LWLi" />
+      <node id="342464601220395635" at="46,0,49,0" concept="0" trace="Rule_Only_Letters_Country#()V" />
+      <node id="342464601220595591" at="65,0,68,0" concept="0" trace="Rule_Only_Letters_State#()V" />
+      <node id="342464601220607542" at="84,0,87,0" concept="0" trace="Rule_Only_Letters_City#()V" />
+      <node id="342464601220616541" at="103,0,106,0" concept="0" trace="Rule_Post_Code_Only_Digits#()V" />
+      <node id="342464601220624942" at="122,0,125,0" concept="0" trace="Rule_Post_Code_Length#()V" />
+      <node id="5676955340386764998" at="141,0,144,0" concept="0" trace="Rule_Phone_Length#()V" />
+      <node id="5676955340386781187" at="160,0,163,0" concept="0" trace="Rule_Phone_Regex#()V" />
+      <node id="5676955340386792831" at="179,0,182,0" concept="0" trace="Rule_Id_positive#()V" />
+      <node id="342464601220395622" at="194,0,197,0" concept="0" trace="Address_ConstraintRules#()V" />
+      <node id="342464601220395635" at="50,0,54,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601220395635" at="55,0,59,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601220595591" at="69,0,73,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601220595591" at="74,0,78,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601220607542" at="88,0,92,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601220607542" at="93,0,97,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601220616541" at="107,0,111,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601220616541" at="112,0,116,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601220624942" at="126,0,130,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601220624942" at="131,0,135,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="5676955340386764998" at="145,0,149,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="5676955340386764998" at="150,0,154,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="5676955340386781187" at="164,0,168,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="5676955340386781187" at="169,0,173,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="5676955340386792831" at="183,0,187,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="5676955340386792831" at="188,0,192,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601220395622" at="36,0,41,0" concept="1" trace="getDeclaredRules#()Ljava/util/List;" />
+      <scope id="342464601220395622" at="38,43,39,17" />
+      <scope id="342464601220395635" at="46,40,47,97" />
+      <scope id="342464601220395635" at="51,63,52,110" />
+      <scope id="342464601220395635" at="56,67,57,18" />
+      <scope id="342464601220595591" at="65,38,66,95" />
+      <scope id="342464601220595591" at="70,63,71,108" />
+      <scope id="342464601220595591" at="75,67,76,18" />
+      <scope id="342464601220607542" at="84,37,85,94" />
+      <scope id="342464601220607542" at="89,63,90,107" />
+      <scope id="342464601220607542" at="94,67,95,18" />
+      <scope id="342464601220616541" at="103,41,104,98" />
+      <scope id="342464601220616541" at="108,63,109,107" />
+      <scope id="342464601220616541" at="113,67,114,18" />
+      <scope id="342464601220624942" at="122,36,123,93" />
+      <scope id="342464601220624942" at="127,63,128,103" />
+      <scope id="342464601220624942" at="132,67,133,18" />
+      <scope id="5676955340386764998" at="141,32,142,89" />
+      <scope id="5676955340386764998" at="146,63,147,107" />
+      <scope id="5676955340386764998" at="151,67,152,18" />
+      <scope id="5676955340386781187" at="160,31,161,88" />
+      <scope id="5676955340386781187" at="165,63,166,110" />
+      <scope id="5676955340386781187" at="170,67,171,18" />
+      <scope id="5676955340386792831" at="179,31,180,88" />
+      <scope id="5676955340386792831" at="184,63,185,88" />
+      <scope id="5676955340386792831" at="189,67,190,18" />
+      <scope id="342464601220395622" at="194,41,195,19" />
+      <scope id="342464601220395635" at="46,0,49,0" />
+      <scope id="342464601220595591" at="65,0,68,0" />
+      <scope id="342464601220607542" at="84,0,87,0" />
+      <scope id="342464601220616541" at="103,0,106,0" />
+      <scope id="342464601220624942" at="122,0,125,0" />
+      <scope id="5676955340386764998" at="141,0,144,0" />
+      <scope id="5676955340386781187" at="160,0,163,0" />
+      <scope id="5676955340386792831" at="179,0,182,0" />
+      <scope id="342464601220395622" at="194,0,197,0" />
+      <scope id="342464601220395635" at="50,0,54,0">
+        <var name="context" id="342464601220395635" />
+      </scope>
+      <scope id="342464601220395635" at="55,0,59,0">
+        <var name="context" id="342464601220395635" />
+      </scope>
+      <scope id="342464601220595591" at="69,0,73,0">
+        <var name="context" id="342464601220595591" />
+      </scope>
+      <scope id="342464601220595591" at="74,0,78,0">
+        <var name="context" id="342464601220595591" />
+      </scope>
+      <scope id="342464601220607542" at="88,0,92,0">
+        <var name="context" id="342464601220607542" />
+      </scope>
+      <scope id="342464601220607542" at="93,0,97,0">
+        <var name="context" id="342464601220607542" />
+      </scope>
+      <scope id="342464601220616541" at="107,0,111,0">
+        <var name="context" id="342464601220616541" />
+      </scope>
+      <scope id="342464601220616541" at="112,0,116,0">
+        <var name="context" id="342464601220616541" />
+      </scope>
+      <scope id="342464601220624942" at="126,0,130,0">
+        <var name="context" id="342464601220624942" />
+      </scope>
+      <scope id="342464601220624942" at="131,0,135,0">
+        <var name="context" id="342464601220624942" />
+      </scope>
+      <scope id="5676955340386764998" at="145,0,149,0">
+        <var name="context" id="5676955340386764998" />
+      </scope>
+      <scope id="5676955340386764998" at="150,0,154,0">
+        <var name="context" id="5676955340386764998" />
+      </scope>
+      <scope id="5676955340386781187" at="164,0,168,0">
+        <var name="context" id="5676955340386781187" />
+      </scope>
+      <scope id="5676955340386781187" at="169,0,173,0">
+        <var name="context" id="5676955340386781187" />
+      </scope>
+      <scope id="5676955340386792831" at="183,0,187,0">
+        <var name="context" id="5676955340386792831" />
+      </scope>
+      <scope id="5676955340386792831" at="188,0,192,0">
+        <var name="context" id="5676955340386792831" />
+      </scope>
+      <scope id="342464601220395622" at="36,0,41,0" />
+      <unit id="342464601220395622" at="198,0,206,0" name="unimodel.constraints.Address_ConstraintRules$PROPS" />
+      <unit id="342464601220395635" at="42,0,60,0" name="unimodel.constraints.Address_ConstraintRules$Rule_Only_Letters_Country" />
+      <unit id="342464601220595591" at="61,0,79,0" name="unimodel.constraints.Address_ConstraintRules$Rule_Only_Letters_State" />
+      <unit id="342464601220607542" at="80,0,98,0" name="unimodel.constraints.Address_ConstraintRules$Rule_Only_Letters_City" />
+      <unit id="342464601220616541" at="99,0,117,0" name="unimodel.constraints.Address_ConstraintRules$Rule_Post_Code_Only_Digits" />
+      <unit id="342464601220624942" at="118,0,136,0" name="unimodel.constraints.Address_ConstraintRules$Rule_Post_Code_Length" />
+      <unit id="5676955340386764998" at="137,0,155,0" name="unimodel.constraints.Address_ConstraintRules$Rule_Phone_Length" />
+      <unit id="5676955340386781187" at="156,0,174,0" name="unimodel.constraints.Address_ConstraintRules$Rule_Phone_Regex" />
+      <unit id="5676955340386792831" at="175,0,193,0" name="unimodel.constraints.Address_ConstraintRules$Rule_Id_positive" />
+      <unit id="342464601220395622" at="22,0,207,0" name="unimodel.constraints.Address_ConstraintRules" />
+    </file>
+    <file name="Address_ConstraintsFeedback.java">
+      <node id="342464601220395622" at="20,0,21,0" concept="3" trace="CONCEPT" />
+      <node id="342464601220395633" at="25,73,26,115" concept="2" />
+      <node id="342464601220595589" at="32,73,33,123" concept="2" />
+      <node id="342464601220607540" at="39,73,40,112" concept="2" />
+      <node id="342464601220616539" at="46,73,47,92" concept="2" />
+      <node id="342464601220624940" at="53,73,54,98" concept="2" />
+      <node id="5676955340386764996" at="60,73,61,91" concept="2" />
+      <node id="5676955340386781185" at="67,73,68,100" concept="2" />
+      <node id="5676955340386792829" at="74,73,75,82" concept="2" />
+      <node id="342464601220395622" at="79,0,80,0" concept="3" trace="PROVIDERS" />
+      <node id="342464601220395622" at="81,40,82,19" concept="4" />
+      <node id="342464601220395622" at="87,58,88,30" concept="2" />
+      <node id="342464601220395622" at="81,0,84,0" concept="0" trace="Address_ConstraintsFeedback#()V" />
+      <node id="342464601220395633" at="23,0,28,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="342464601220595589" at="30,0,35,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="342464601220607540" at="37,0,42,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="342464601220616539" at="44,0,49,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="342464601220624940" at="51,0,56,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="5676955340386764996" at="58,0,63,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="5676955340386781185" at="65,0,70,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="5676955340386792829" at="72,0,77,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="342464601220395622" at="85,0,90,0" concept="1" trace="getDeclaredProviders#()Ljava/util/stream/Stream;" />
+      <node id="342464601220395633" at="22,0,29,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_kacaqw_a" />
+      <node id="342464601220595589" at="29,0,36,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_kacaqw_b" />
+      <node id="342464601220607540" at="36,0,43,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_kacaqw_c" />
+      <node id="342464601220616539" at="43,0,50,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_kacaqw_d" />
+      <node id="342464601220624940" at="50,0,57,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_kacaqw_e" />
+      <node id="5676955340386764996" at="57,0,64,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_kacaqw_f" />
+      <node id="5676955340386781185" at="64,0,71,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_kacaqw_g" />
+      <node id="5676955340386792829" at="71,0,78,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_kacaqw_h" />
+      <scope id="342464601220395633" at="25,73,26,115" />
+      <scope id="342464601220595589" at="32,73,33,123" />
+      <scope id="342464601220607540" at="39,73,40,112" />
+      <scope id="342464601220616539" at="46,73,47,92" />
+      <scope id="342464601220624940" at="53,73,54,98" />
+      <scope id="5676955340386764996" at="60,73,61,91" />
+      <scope id="5676955340386781185" at="67,73,68,100" />
+      <scope id="5676955340386792829" at="74,73,75,82" />
+      <scope id="342464601220395622" at="81,40,82,19" />
+      <scope id="342464601220395622" at="87,58,88,30" />
+      <scope id="342464601220395622" at="81,0,84,0" />
+      <scope id="342464601220395633" at="23,0,28,0">
+        <var name="context" id="342464601220395633" />
+      </scope>
+      <scope id="342464601220595589" at="30,0,35,0">
+        <var name="context" id="342464601220595589" />
+      </scope>
+      <scope id="342464601220607540" at="37,0,42,0">
+        <var name="context" id="342464601220607540" />
+      </scope>
+      <scope id="342464601220616539" at="44,0,49,0">
+        <var name="context" id="342464601220616539" />
+      </scope>
+      <scope id="342464601220624940" at="51,0,56,0">
+        <var name="context" id="342464601220624940" />
+      </scope>
+      <scope id="5676955340386764996" at="58,0,63,0">
+        <var name="context" id="5676955340386764996" />
+      </scope>
+      <scope id="5676955340386781185" at="65,0,70,0">
+        <var name="context" id="5676955340386781185" />
+      </scope>
+      <scope id="5676955340386792829" at="72,0,77,0">
+        <var name="context" id="5676955340386792829" />
+      </scope>
+      <scope id="342464601220395622" at="85,0,90,0" />
+      <unit id="342464601220395633" at="22,111,28,3" name="unimodel.constraints.Address_ConstraintsFeedback$1" />
+      <unit id="342464601220595589" at="29,111,35,3" name="unimodel.constraints.Address_ConstraintsFeedback$2" />
+      <unit id="342464601220607540" at="36,111,42,3" name="unimodel.constraints.Address_ConstraintsFeedback$3" />
+      <unit id="342464601220616539" at="43,111,49,3" name="unimodel.constraints.Address_ConstraintsFeedback$4" />
+      <unit id="342464601220624940" at="50,111,56,3" name="unimodel.constraints.Address_ConstraintsFeedback$5" />
+      <unit id="5676955340386764996" at="57,111,63,3" name="unimodel.constraints.Address_ConstraintsFeedback$6" />
+      <unit id="5676955340386781185" at="64,111,70,3" name="unimodel.constraints.Address_ConstraintsFeedback$7" />
+      <unit id="5676955340386792829" at="71,111,77,3" name="unimodel.constraints.Address_ConstraintsFeedback$8" />
+      <unit id="342464601220395622" at="19,0,91,0" name="unimodel.constraints.Address_ConstraintsFeedback" />
+    </file>
+  </root>
+  <root nodeRef="r:18f26838-7640-4eda-91b6-ad750b54a45f(unimodel.constraints)/342464601221061123">
+    <file name="Class_ConstraintRules.java">
+      <node id="342464601221061123" at="23,0,24,0" concept="3" trace="CONCEPT" />
+      <node id="342464601221104473" at="25,0,26,0" concept="3" trace="check_id342464601221104473" />
+      <node id="342464601222556525" at="26,0,27,0" concept="3" trace="check_id342464601222556525" />
+      <node id="342464601222565357" at="27,0,28,0" concept="3" trace="check_id342464601222565357" />
+      <node id="342464601221061123" at="29,0,30,0" concept="3" trace="RULES" />
+      <node id="342464601221061123" at="33,43,34,17" concept="2" />
+      <node id="342464601221104473" at="38,0,39,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="342464601221104473" at="39,0,40,0" concept="3" trace="ID_Seats_Is_Positive" />
+      <node id="342464601221104473" at="41,37,42,94" concept="4" />
+      <node id="342464601221104473" at="46,63,47,90" concept="2" />
+      <node id="342464601221104473" at="51,67,52,18" concept="2" />
+      <node id="342464601222556525" at="57,0,58,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="342464601222556525" at="58,0,59,0" concept="3" trace="ID_Blackboard_Positive" />
+      <node id="342464601222556525" at="60,39,61,96" concept="4" />
+      <node id="342464601222556525" at="65,63,66,96" concept="2" />
+      <node id="342464601222556525" at="70,67,71,18" concept="2" />
+      <node id="342464601222565357" at="76,0,77,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="342464601222565357" at="77,0,78,0" concept="3" trace="ID_Speaker_Positive" />
+      <node id="342464601222565357" at="79,36,80,93" concept="4" />
+      <node id="342464601222565357" at="84,63,85,93" concept="2" />
+      <node id="342464601222565357" at="89,67,90,18" concept="2" />
+      <node id="342464601221061123" at="94,39,95,19" concept="4" />
+      <node id="342464601221061123" at="99,0,100,0" concept="3" trace="seats$TYDT" />
+      <node id="342464601221061123" at="100,0,101,0" concept="3" trace="blackboard$U43g" />
+      <node id="342464601221061123" at="101,0,102,0" concept="3" trace="speaker$U4Kj" />
+      <node id="342464601221104473" at="41,0,44,0" concept="0" trace="Rule_Seats_Is_Positive#()V" />
+      <node id="342464601222556525" at="60,0,63,0" concept="0" trace="Rule_Blackboard_Positive#()V" />
+      <node id="342464601222565357" at="79,0,82,0" concept="0" trace="Rule_Speaker_Positive#()V" />
+      <node id="342464601221061123" at="94,0,97,0" concept="0" trace="Class_ConstraintRules#()V" />
+      <node id="342464601221104473" at="45,0,49,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601221104473" at="50,0,54,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601222556525" at="64,0,68,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601222556525" at="69,0,73,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601222565357" at="83,0,87,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601222565357" at="88,0,92,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601221061123" at="31,0,36,0" concept="1" trace="getDeclaredRules#()Ljava/util/List;" />
+      <scope id="342464601221061123" at="33,43,34,17" />
+      <scope id="342464601221104473" at="41,37,42,94" />
+      <scope id="342464601221104473" at="46,63,47,90" />
+      <scope id="342464601221104473" at="51,67,52,18" />
+      <scope id="342464601222556525" at="60,39,61,96" />
+      <scope id="342464601222556525" at="65,63,66,96" />
+      <scope id="342464601222556525" at="70,67,71,18" />
+      <scope id="342464601222565357" at="79,36,80,93" />
+      <scope id="342464601222565357" at="84,63,85,93" />
+      <scope id="342464601222565357" at="89,67,90,18" />
+      <scope id="342464601221061123" at="94,39,95,19" />
+      <scope id="342464601221104473" at="41,0,44,0" />
+      <scope id="342464601222556525" at="60,0,63,0" />
+      <scope id="342464601222565357" at="79,0,82,0" />
+      <scope id="342464601221061123" at="94,0,97,0" />
+      <scope id="342464601221104473" at="45,0,49,0">
+        <var name="context" id="342464601221104473" />
+      </scope>
+      <scope id="342464601221104473" at="50,0,54,0">
+        <var name="context" id="342464601221104473" />
+      </scope>
+      <scope id="342464601222556525" at="64,0,68,0">
+        <var name="context" id="342464601222556525" />
+      </scope>
+      <scope id="342464601222556525" at="69,0,73,0">
+        <var name="context" id="342464601222556525" />
+      </scope>
+      <scope id="342464601222565357" at="83,0,87,0">
+        <var name="context" id="342464601222565357" />
+      </scope>
+      <scope id="342464601222565357" at="88,0,92,0">
+        <var name="context" id="342464601222565357" />
+      </scope>
+      <scope id="342464601221061123" at="31,0,36,0" />
+      <unit id="342464601221061123" at="98,0,103,0" name="unimodel.constraints.Class_ConstraintRules$PROPS" />
+      <unit id="342464601221104473" at="37,0,55,0" name="unimodel.constraints.Class_ConstraintRules$Rule_Seats_Is_Positive" />
+      <unit id="342464601222556525" at="56,0,74,0" name="unimodel.constraints.Class_ConstraintRules$Rule_Blackboard_Positive" />
+      <unit id="342464601222565357" at="75,0,93,0" name="unimodel.constraints.Class_ConstraintRules$Rule_Speaker_Positive" />
+      <unit id="342464601221061123" at="22,0,104,0" name="unimodel.constraints.Class_ConstraintRules" />
+    </file>
+    <file name="Class_ConstraintsFeedback.java">
+      <node id="342464601221061123" at="20,0,21,0" concept="3" trace="CONCEPT" />
+      <node id="342464601221104471" at="25,73,26,95" concept="2" />
+      <node id="342464601222556523" at="32,73,33,111" concept="2" />
+      <node id="342464601222565355" at="39,73,40,108" concept="2" />
+      <node id="342464601221061123" at="44,0,45,0" concept="3" trace="PROVIDERS" />
+      <node id="342464601221061123" at="46,38,47,19" concept="4" />
+      <node id="342464601221061123" at="52,58,53,30" concept="2" />
+      <node id="342464601221061123" at="46,0,49,0" concept="0" trace="Class_ConstraintsFeedback#()V" />
+      <node id="342464601221104471" at="23,0,28,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="342464601222556523" at="30,0,35,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="342464601222565355" at="37,0,42,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="342464601221061123" at="50,0,55,0" concept="1" trace="getDeclaredProviders#()Ljava/util/stream/Stream;" />
+      <node id="342464601221104471" at="22,0,29,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_6rbpka_a" />
+      <node id="342464601222556523" at="29,0,36,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_6rbpka_b" />
+      <node id="342464601222565355" at="36,0,43,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_6rbpka_c" />
+      <scope id="342464601221104471" at="25,73,26,95" />
+      <scope id="342464601222556523" at="32,73,33,111" />
+      <scope id="342464601222565355" at="39,73,40,108" />
+      <scope id="342464601221061123" at="46,38,47,19" />
+      <scope id="342464601221061123" at="52,58,53,30" />
+      <scope id="342464601221061123" at="46,0,49,0" />
+      <scope id="342464601221104471" at="23,0,28,0">
+        <var name="context" id="342464601221104471" />
+      </scope>
+      <scope id="342464601222556523" at="30,0,35,0">
+        <var name="context" id="342464601222556523" />
+      </scope>
+      <scope id="342464601222565355" at="37,0,42,0">
+        <var name="context" id="342464601222565355" />
+      </scope>
+      <scope id="342464601221061123" at="50,0,55,0" />
+      <unit id="342464601221104471" at="22,111,28,3" name="unimodel.constraints.Class_ConstraintsFeedback$1" />
+      <unit id="342464601222556523" at="29,111,35,3" name="unimodel.constraints.Class_ConstraintsFeedback$2" />
+      <unit id="342464601222565355" at="36,111,42,3" name="unimodel.constraints.Class_ConstraintsFeedback$3" />
+      <unit id="342464601221061123" at="19,0,56,0" name="unimodel.constraints.Class_ConstraintsFeedback" />
+    </file>
+  </root>
+  <root nodeRef="r:18f26838-7640-4eda-91b6-ad750b54a45f(unimodel.constraints)/342464601221061129">
+    <file name="Room_ConstraintRules.java">
+      <node id="342464601221061129" at="23,0,24,0" concept="3" trace="CONCEPT" />
+      <node id="342464601222577279" at="25,0,26,0" concept="3" trace="check_id342464601222577279" />
+      <node id="342464601221061129" at="27,0,28,0" concept="3" trace="RULES" />
+      <node id="342464601221061129" at="31,43,32,17" concept="2" />
+      <node id="342464601222577279" at="36,0,37,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="342464601222577279" at="37,0,38,0" concept="3" trace="ID_socket" />
+      <node id="342464601222577279" at="39,26,40,83" concept="4" />
+      <node id="342464601222577279" at="44,63,45,92" concept="2" />
+      <node id="342464601222577279" at="49,67,50,18" concept="2" />
+      <node id="342464601221061129" at="54,38,55,19" concept="4" />
+      <node id="342464601221061129" at="59,0,60,0" concept="3" trace="socket$QNUt" />
+      <node id="342464601222577279" at="39,0,42,0" concept="0" trace="Rule_socket#()V" />
+      <node id="342464601221061129" at="54,0,57,0" concept="0" trace="Room_ConstraintRules#()V" />
+      <node id="342464601222577279" at="43,0,47,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601222577279" at="48,0,52,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="342464601221061129" at="29,0,34,0" concept="1" trace="getDeclaredRules#()Ljava/util/List;" />
+      <scope id="342464601221061129" at="31,43,32,17" />
+      <scope id="342464601222577279" at="39,26,40,83" />
+      <scope id="342464601222577279" at="44,63,45,92" />
+      <scope id="342464601222577279" at="49,67,50,18" />
+      <scope id="342464601221061129" at="54,38,55,19" />
+      <scope id="342464601222577279" at="39,0,42,0" />
+      <scope id="342464601221061129" at="54,0,57,0" />
+      <scope id="342464601222577279" at="43,0,47,0">
+        <var name="context" id="342464601222577279" />
+      </scope>
+      <scope id="342464601222577279" at="48,0,52,0">
+        <var name="context" id="342464601222577279" />
+      </scope>
+      <scope id="342464601221061129" at="29,0,34,0" />
+      <unit id="342464601221061129" at="58,0,61,0" name="unimodel.constraints.Room_ConstraintRules$PROPS" />
+      <unit id="342464601222577279" at="35,0,53,0" name="unimodel.constraints.Room_ConstraintRules$Rule_socket" />
+      <unit id="342464601221061129" at="22,0,62,0" name="unimodel.constraints.Room_ConstraintRules" />
+    </file>
+    <file name="Room_ConstraintsFeedback.java">
+      <node id="342464601221061129" at="20,0,21,0" concept="3" trace="CONCEPT" />
+      <node id="342464601222577277" at="25,73,26,96" concept="2" />
+      <node id="342464601221061129" at="30,0,31,0" concept="3" trace="PROVIDERS" />
+      <node id="342464601221061129" at="32,37,33,19" concept="4" />
+      <node id="342464601221061129" at="38,58,39,30" concept="2" />
+      <node id="342464601221061129" at="32,0,35,0" concept="0" trace="Room_ConstraintsFeedback#()V" />
+      <node id="342464601222577277" at="23,0,28,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="342464601221061129" at="36,0,41,0" concept="1" trace="getDeclaredProviders#()Ljava/util/stream/Stream;" />
+      <node id="342464601222577277" at="22,0,29,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_nfu81n_a" />
+      <scope id="342464601222577277" at="25,73,26,96" />
+      <scope id="342464601221061129" at="32,37,33,19" />
+      <scope id="342464601221061129" at="38,58,39,30" />
+      <scope id="342464601221061129" at="32,0,35,0" />
+      <scope id="342464601222577277" at="23,0,28,0">
+        <var name="context" id="342464601222577277" />
+      </scope>
+      <scope id="342464601221061129" at="36,0,41,0" />
+      <unit id="342464601222577277" at="22,111,28,3" name="unimodel.constraints.Room_ConstraintsFeedback$1" />
+      <unit id="342464601221061129" at="19,0,42,0" name="unimodel.constraints.Room_ConstraintsFeedback" />
+    </file>
+  </root>
+  <root nodeRef="r:18f26838-7640-4eda-91b6-ad750b54a45f(unimodel.constraints)/8742999790642829663">
+    <file name="University_ConstraintRules.java">
+      <node id="8742999790642829663" at="15,0,16,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790642829663" at="18,0,19,0" concept="3" trace="RULES" />
+      <node id="8742999790642829663" at="22,43,23,17" concept="2" />
+      <node id="8742999790642829663" at="26,44,27,19" concept="4" />
+      <node id="8742999790642829663" at="26,0,29,0" concept="0" trace="University_ConstraintRules#()V" />
+      <node id="8742999790642829663" at="20,0,25,0" concept="1" trace="getDeclaredRules#()Ljava/util/List;" />
+      <scope id="8742999790642829663" at="22,43,23,17" />
+      <scope id="8742999790642829663" at="26,44,27,19" />
+      <scope id="8742999790642829663" at="26,0,29,0" />
+      <scope id="8742999790642829663" at="20,0,25,0" />
+      <unit id="8742999790642829663" at="14,0,30,0" name="unimodel.constraints.University_ConstraintRules" />
+    </file>
+  </root>
+  <root nodeRef="r:18f26838-7640-4eda-91b6-ad750b54a45f(unimodel.constraints)/8742999790642829664">
+    <file name="Building_ConstraintRules.java">
+      <node id="8742999790642829664" at="15,0,16,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790642829664" at="18,0,19,0" concept="3" trace="RULES" />
+      <node id="8742999790642829664" at="22,43,23,17" concept="2" />
+      <node id="8742999790642829664" at="26,42,27,19" concept="4" />
+      <node id="8742999790642829664" at="26,0,29,0" concept="0" trace="Building_ConstraintRules#()V" />
+      <node id="8742999790642829664" at="20,0,25,0" concept="1" trace="getDeclaredRules#()Ljava/util/List;" />
+      <scope id="8742999790642829664" at="22,43,23,17" />
+      <scope id="8742999790642829664" at="26,42,27,19" />
+      <scope id="8742999790642829664" at="26,0,29,0" />
+      <scope id="8742999790642829664" at="20,0,25,0" />
+      <unit id="8742999790642829664" at="14,0,30,0" name="unimodel.constraints.Building_ConstraintRules" />
+    </file>
+  </root>
+  <root nodeRef="r:18f26838-7640-4eda-91b6-ad750b54a45f(unimodel.constraints)/8742999790642921861">
+    <file name="Floor_ConstraintRules.java">
+      <node id="8742999790642921861" at="23,0,24,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790642921866" at="25,0,26,0" concept="3" trace="check_id8742999790642921866" />
+      <node id="8742999790642921861" at="27,0,28,0" concept="3" trace="RULES" />
+      <node id="8742999790642921861" at="31,43,32,17" concept="2" />
+      <node id="8742999790642921866" at="36,0,37,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="8742999790642921866" at="37,0,38,0" concept="3" trace="ID_Bathroom_Positive" />
+      <node id="8742999790642921866" at="39,37,40,94" concept="4" />
+      <node id="8742999790642921866" at="44,63,45,95" concept="2" />
+      <node id="8742999790642921866" at="49,67,50,18" concept="2" />
+      <node id="8742999790642921861" at="54,39,55,19" concept="4" />
+      <node id="8742999790642921861" at="59,0,60,0" concept="3" trace="bathrooms$Tbw0" />
+      <node id="8742999790642921866" at="39,0,42,0" concept="0" trace="Rule_Bathroom_Positive#()V" />
+      <node id="8742999790642921861" at="54,0,57,0" concept="0" trace="Floor_ConstraintRules#()V" />
+      <node id="8742999790642921866" at="43,0,47,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790642921866" at="48,0,52,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790642921861" at="29,0,34,0" concept="1" trace="getDeclaredRules#()Ljava/util/List;" />
+      <scope id="8742999790642921861" at="31,43,32,17" />
+      <scope id="8742999790642921866" at="39,37,40,94" />
+      <scope id="8742999790642921866" at="44,63,45,95" />
+      <scope id="8742999790642921866" at="49,67,50,18" />
+      <scope id="8742999790642921861" at="54,39,55,19" />
+      <scope id="8742999790642921866" at="39,0,42,0" />
+      <scope id="8742999790642921861" at="54,0,57,0" />
+      <scope id="8742999790642921866" at="43,0,47,0">
+        <var name="context" id="8742999790642921866" />
+      </scope>
+      <scope id="8742999790642921866" at="48,0,52,0">
+        <var name="context" id="8742999790642921866" />
+      </scope>
+      <scope id="8742999790642921861" at="29,0,34,0" />
+      <unit id="8742999790642921861" at="58,0,61,0" name="unimodel.constraints.Floor_ConstraintRules$PROPS" />
+      <unit id="8742999790642921866" at="35,0,53,0" name="unimodel.constraints.Floor_ConstraintRules$Rule_Bathroom_Positive" />
+      <unit id="8742999790642921861" at="22,0,62,0" name="unimodel.constraints.Floor_ConstraintRules" />
+    </file>
+    <file name="Floor_ConstraintsFeedback.java">
+      <node id="8742999790642921861" at="20,0,21,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790642921865" at="25,73,26,98" concept="2" />
+      <node id="8742999790642921861" at="30,0,31,0" concept="3" trace="PROVIDERS" />
+      <node id="8742999790642921861" at="32,38,33,19" concept="4" />
+      <node id="8742999790642921861" at="38,58,39,30" concept="2" />
+      <node id="8742999790642921861" at="32,0,35,0" concept="0" trace="Floor_ConstraintsFeedback#()V" />
+      <node id="8742999790642921865" at="23,0,28,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="8742999790642921861" at="36,0,41,0" concept="1" trace="getDeclaredProviders#()Ljava/util/stream/Stream;" />
+      <node id="8742999790642921865" at="22,0,29,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_mxmhys_a" />
+      <scope id="8742999790642921865" at="25,73,26,98" />
+      <scope id="8742999790642921861" at="32,38,33,19" />
+      <scope id="8742999790642921861" at="38,58,39,30" />
+      <scope id="8742999790642921861" at="32,0,35,0" />
+      <scope id="8742999790642921865" at="23,0,28,0">
+        <var name="context" id="8742999790642921865" />
+      </scope>
+      <scope id="8742999790642921861" at="36,0,41,0" />
+      <unit id="8742999790642921865" at="22,111,28,3" name="unimodel.constraints.Floor_ConstraintsFeedback$1" />
+      <unit id="8742999790642921861" at="19,0,42,0" name="unimodel.constraints.Floor_ConstraintsFeedback" />
+    </file>
+  </root>
+  <root nodeRef="r:18f26838-7640-4eda-91b6-ad750b54a45f(unimodel.constraints)/8742999790642953264">
+    <file name="Library_ConstraintRules.java">
+      <node id="8742999790642953264" at="23,0,24,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790642953269" at="25,0,26,0" concept="3" trace="check_id8742999790642953269" />
+      <node id="8742999790642953344" at="26,0,27,0" concept="3" trace="check_id8742999790642953344" />
+      <node id="8742999790642953264" at="28,0,29,0" concept="3" trace="RULES" />
+      <node id="8742999790642953264" at="32,43,33,17" concept="2" />
+      <node id="8742999790642953269" at="37,0,38,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="8742999790642953269" at="38,0,39,0" concept="3" trace="ID_Workstation_Positive" />
+      <node id="8742999790642953269" at="40,40,41,97" concept="4" />
+      <node id="8742999790642953269" at="45,63,46,98" concept="2" />
+      <node id="8742999790642953269" at="50,67,51,18" concept="2" />
+      <node id="8742999790642953344" at="56,0,57,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="8742999790642953344" at="57,0,58,0" concept="3" trace="ID_Computers_Positive" />
+      <node id="8742999790642953344" at="59,38,60,95" concept="4" />
+      <node id="8742999790642953344" at="64,63,65,95" concept="2" />
+      <node id="8742999790642953344" at="69,67,70,18" concept="2" />
+      <node id="8742999790642953264" at="74,41,75,19" concept="4" />
+      <node id="8742999790642953264" at="79,0,80,0" concept="3" trace="workstations$Qcwk" />
+      <node id="8742999790642953264" at="80,0,81,0" concept="3" trace="computers$QcYm" />
+      <node id="8742999790642953269" at="40,0,43,0" concept="0" trace="Rule_Workstation_Positive#()V" />
+      <node id="8742999790642953344" at="59,0,62,0" concept="0" trace="Rule_Computers_Positive#()V" />
+      <node id="8742999790642953264" at="74,0,77,0" concept="0" trace="Library_ConstraintRules#()V" />
+      <node id="8742999790642953269" at="44,0,48,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790642953269" at="49,0,53,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790642953344" at="63,0,67,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790642953344" at="68,0,72,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790642953264" at="30,0,35,0" concept="1" trace="getDeclaredRules#()Ljava/util/List;" />
+      <scope id="8742999790642953264" at="32,43,33,17" />
+      <scope id="8742999790642953269" at="40,40,41,97" />
+      <scope id="8742999790642953269" at="45,63,46,98" />
+      <scope id="8742999790642953269" at="50,67,51,18" />
+      <scope id="8742999790642953344" at="59,38,60,95" />
+      <scope id="8742999790642953344" at="64,63,65,95" />
+      <scope id="8742999790642953344" at="69,67,70,18" />
+      <scope id="8742999790642953264" at="74,41,75,19" />
+      <scope id="8742999790642953269" at="40,0,43,0" />
+      <scope id="8742999790642953344" at="59,0,62,0" />
+      <scope id="8742999790642953264" at="74,0,77,0" />
+      <scope id="8742999790642953269" at="44,0,48,0">
+        <var name="context" id="8742999790642953269" />
+      </scope>
+      <scope id="8742999790642953269" at="49,0,53,0">
+        <var name="context" id="8742999790642953269" />
+      </scope>
+      <scope id="8742999790642953344" at="63,0,67,0">
+        <var name="context" id="8742999790642953344" />
+      </scope>
+      <scope id="8742999790642953344" at="68,0,72,0">
+        <var name="context" id="8742999790642953344" />
+      </scope>
+      <scope id="8742999790642953264" at="30,0,35,0" />
+      <unit id="8742999790642953264" at="78,0,82,0" name="unimodel.constraints.Library_ConstraintRules$PROPS" />
+      <unit id="8742999790642953269" at="36,0,54,0" name="unimodel.constraints.Library_ConstraintRules$Rule_Workstation_Positive" />
+      <unit id="8742999790642953344" at="55,0,73,0" name="unimodel.constraints.Library_ConstraintRules$Rule_Computers_Positive" />
+      <unit id="8742999790642953264" at="22,0,83,0" name="unimodel.constraints.Library_ConstraintRules" />
+    </file>
+    <file name="Library_ConstraintsFeedback.java">
+      <node id="8742999790642953264" at="20,0,21,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790642953268" at="25,73,26,104" concept="2" />
+      <node id="8742999790642953342" at="32,73,33,98" concept="2" />
+      <node id="8742999790642953264" at="37,0,38,0" concept="3" trace="PROVIDERS" />
+      <node id="8742999790642953264" at="39,40,40,19" concept="4" />
+      <node id="8742999790642953264" at="45,58,46,30" concept="2" />
+      <node id="8742999790642953264" at="39,0,42,0" concept="0" trace="Library_ConstraintsFeedback#()V" />
+      <node id="8742999790642953268" at="23,0,28,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="8742999790642953342" at="30,0,35,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="8742999790642953264" at="43,0,48,0" concept="1" trace="getDeclaredProviders#()Ljava/util/stream/Stream;" />
+      <node id="8742999790642953268" at="22,0,29,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_n0f6kr_a" />
+      <node id="8742999790642953342" at="29,0,36,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_n0f6kr_b" />
+      <scope id="8742999790642953268" at="25,73,26,104" />
+      <scope id="8742999790642953342" at="32,73,33,98" />
+      <scope id="8742999790642953264" at="39,40,40,19" />
+      <scope id="8742999790642953264" at="45,58,46,30" />
+      <scope id="8742999790642953264" at="39,0,42,0" />
+      <scope id="8742999790642953268" at="23,0,28,0">
+        <var name="context" id="8742999790642953268" />
+      </scope>
+      <scope id="8742999790642953342" at="30,0,35,0">
+        <var name="context" id="8742999790642953342" />
+      </scope>
+      <scope id="8742999790642953264" at="43,0,48,0" />
+      <unit id="8742999790642953268" at="22,111,28,3" name="unimodel.constraints.Library_ConstraintsFeedback$1" />
+      <unit id="8742999790642953342" at="29,111,35,3" name="unimodel.constraints.Library_ConstraintsFeedback$2" />
+      <unit id="8742999790642953264" at="19,0,49,0" name="unimodel.constraints.Library_ConstraintsFeedback" />
+    </file>
+  </root>
+  <root nodeRef="r:18f26838-7640-4eda-91b6-ad750b54a45f(unimodel.constraints)/8742999790642971792">
+    <file name="Book_ConstraintRules.java">
+      <node id="8742999790642971792" at="23,0,24,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790642971797" at="25,0,26,0" concept="3" trace="check_id8742999790642971797" />
+      <node id="8742999790642995291" at="26,0,27,0" concept="3" trace="check_id8742999790642995291" />
+      <node id="8742999790643011170" at="27,0,28,0" concept="3" trace="check_id8742999790643011170" />
+      <node id="8742999790642971792" at="29,0,30,0" concept="3" trace="RULES" />
+      <node id="8742999790642971792" at="33,43,34,17" concept="2" />
+      <node id="8742999790642971797" at="38,0,39,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="8742999790642971797" at="39,0,40,0" concept="3" trace="ID_Quantity_Positive" />
+      <node id="8742999790642971797" at="41,37,42,94" concept="4" />
+      <node id="8742999790642971797" at="46,63,47,94" concept="2" />
+      <node id="8742999790642971797" at="51,67,52,18" concept="2" />
+      <node id="8742999790642995291" at="57,0,58,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="8742999790642995291" at="58,0,59,0" concept="3" trace="ID_ISBN_Lenght" />
+      <node id="8742999790642995291" at="60,31,61,88" concept="4" />
+      <node id="8742999790642995291" at="65,63,66,99" concept="2" />
+      <node id="8742999790642995291" at="70,67,71,18" concept="2" />
+      <node id="8742999790643011170" at="76,0,77,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="8742999790643011170" at="77,0,78,0" concept="3" trace="ID_ISBN_Only_Digit" />
+      <node id="8742999790643011170" at="79,35,80,92" concept="4" />
+      <node id="8742999790643011170" at="84,63,85,102" concept="2" />
+      <node id="8742999790643011170" at="89,67,90,18" concept="2" />
+      <node id="8742999790642971792" at="94,38,95,19" concept="4" />
+      <node id="8742999790642971792" at="99,0,100,0" concept="3" trace="quantity$QlDV" />
+      <node id="8742999790642971792" at="100,0,101,0" concept="3" trace="ISBN$Qr3i" />
+      <node id="8742999790642971797" at="41,0,44,0" concept="0" trace="Rule_Quantity_Positive#()V" />
+      <node id="8742999790642995291" at="60,0,63,0" concept="0" trace="Rule_ISBN_Lenght#()V" />
+      <node id="8742999790643011170" at="79,0,82,0" concept="0" trace="Rule_ISBN_Only_Digit#()V" />
+      <node id="8742999790642971792" at="94,0,97,0" concept="0" trace="Book_ConstraintRules#()V" />
+      <node id="8742999790642971797" at="45,0,49,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790642971797" at="50,0,54,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790642995291" at="64,0,68,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790642995291" at="69,0,73,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790643011170" at="83,0,87,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790643011170" at="88,0,92,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790642971792" at="31,0,36,0" concept="1" trace="getDeclaredRules#()Ljava/util/List;" />
+      <scope id="8742999790642971792" at="33,43,34,17" />
+      <scope id="8742999790642971797" at="41,37,42,94" />
+      <scope id="8742999790642971797" at="46,63,47,94" />
+      <scope id="8742999790642971797" at="51,67,52,18" />
+      <scope id="8742999790642995291" at="60,31,61,88" />
+      <scope id="8742999790642995291" at="65,63,66,99" />
+      <scope id="8742999790642995291" at="70,67,71,18" />
+      <scope id="8742999790643011170" at="79,35,80,92" />
+      <scope id="8742999790643011170" at="84,63,85,102" />
+      <scope id="8742999790643011170" at="89,67,90,18" />
+      <scope id="8742999790642971792" at="94,38,95,19" />
+      <scope id="8742999790642971797" at="41,0,44,0" />
+      <scope id="8742999790642995291" at="60,0,63,0" />
+      <scope id="8742999790643011170" at="79,0,82,0" />
+      <scope id="8742999790642971792" at="94,0,97,0" />
+      <scope id="8742999790642971797" at="45,0,49,0">
+        <var name="context" id="8742999790642971797" />
+      </scope>
+      <scope id="8742999790642971797" at="50,0,54,0">
+        <var name="context" id="8742999790642971797" />
+      </scope>
+      <scope id="8742999790642995291" at="64,0,68,0">
+        <var name="context" id="8742999790642995291" />
+      </scope>
+      <scope id="8742999790642995291" at="69,0,73,0">
+        <var name="context" id="8742999790642995291" />
+      </scope>
+      <scope id="8742999790643011170" at="83,0,87,0">
+        <var name="context" id="8742999790643011170" />
+      </scope>
+      <scope id="8742999790643011170" at="88,0,92,0">
+        <var name="context" id="8742999790643011170" />
+      </scope>
+      <scope id="8742999790642971792" at="31,0,36,0" />
+      <unit id="8742999790642971792" at="98,0,102,0" name="unimodel.constraints.Book_ConstraintRules$PROPS" />
+      <unit id="8742999790642971797" at="37,0,55,0" name="unimodel.constraints.Book_ConstraintRules$Rule_Quantity_Positive" />
+      <unit id="8742999790642995291" at="56,0,74,0" name="unimodel.constraints.Book_ConstraintRules$Rule_ISBN_Lenght" />
+      <unit id="8742999790643011170" at="75,0,93,0" name="unimodel.constraints.Book_ConstraintRules$Rule_ISBN_Only_Digit" />
+      <unit id="8742999790642971792" at="22,0,103,0" name="unimodel.constraints.Book_ConstraintRules" />
+    </file>
+    <file name="Book_ConstraintsFeedback.java">
+      <node id="8742999790642971792" at="20,0,21,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790642971796" at="25,73,26,109" concept="2" />
+      <node id="8742999790642995289" at="32,73,33,108" concept="2" />
+      <node id="8742999790643011168" at="39,73,40,96" concept="2" />
+      <node id="8742999790642971792" at="44,0,45,0" concept="3" trace="PROVIDERS" />
+      <node id="8742999790642971792" at="46,37,47,19" concept="4" />
+      <node id="8742999790642971792" at="52,58,53,30" concept="2" />
+      <node id="8742999790642971792" at="46,0,49,0" concept="0" trace="Book_ConstraintsFeedback#()V" />
+      <node id="8742999790642971796" at="23,0,28,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="8742999790642995289" at="30,0,35,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="8742999790643011168" at="37,0,42,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="8742999790642971792" at="50,0,55,0" concept="1" trace="getDeclaredProviders#()Ljava/util/stream/Stream;" />
+      <node id="8742999790642971796" at="22,0,29,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_st5qki_a" />
+      <node id="8742999790642995289" at="29,0,36,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_st5qki_b" />
+      <node id="8742999790643011168" at="36,0,43,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_st5qki_c" />
+      <scope id="8742999790642971796" at="25,73,26,109" />
+      <scope id="8742999790642995289" at="32,73,33,108" />
+      <scope id="8742999790643011168" at="39,73,40,96" />
+      <scope id="8742999790642971792" at="46,37,47,19" />
+      <scope id="8742999790642971792" at="52,58,53,30" />
+      <scope id="8742999790642971792" at="46,0,49,0" />
+      <scope id="8742999790642971796" at="23,0,28,0">
+        <var name="context" id="8742999790642971796" />
+      </scope>
+      <scope id="8742999790642995289" at="30,0,35,0">
+        <var name="context" id="8742999790642995289" />
+      </scope>
+      <scope id="8742999790643011168" at="37,0,42,0">
+        <var name="context" id="8742999790643011168" />
+      </scope>
+      <scope id="8742999790642971792" at="50,0,55,0" />
+      <unit id="8742999790642971796" at="22,111,28,3" name="unimodel.constraints.Book_ConstraintsFeedback$1" />
+      <unit id="8742999790642995289" at="29,111,35,3" name="unimodel.constraints.Book_ConstraintsFeedback$2" />
+      <unit id="8742999790643011168" at="36,111,42,3" name="unimodel.constraints.Book_ConstraintsFeedback$3" />
+      <unit id="8742999790642971792" at="19,0,56,0" name="unimodel.constraints.Book_ConstraintsFeedback" />
+    </file>
+  </root>
+  <root nodeRef="r:18f26838-7640-4eda-91b6-ad750b54a45f(unimodel.constraints)/8742999790643036497">
+    <file name="Office_ConstraintRules.java">
+      <node id="8742999790643036497" at="23,0,24,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790643036502" at="25,0,26,0" concept="3" trace="check_id8742999790643036502" />
+      <node id="7882222383593919205" at="26,0,27,0" concept="3" trace="check_id7882222383593919205" />
+      <node id="7882222383593928490" at="27,0,28,0" concept="3" trace="check_id7882222383593928490" />
+      <node id="8742999790643036497" at="29,0,30,0" concept="3" trace="RULES" />
+      <node id="8742999790643036497" at="33,43,34,17" concept="2" />
+      <node id="8742999790643036502" at="38,0,39,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="8742999790643036502" at="39,0,40,0" concept="3" trace="ID_Capacity_Positive" />
+      <node id="8742999790643036502" at="41,37,42,94" concept="4" />
+      <node id="8742999790643036502" at="46,63,47,94" concept="2" />
+      <node id="8742999790643036502" at="51,67,52,18" concept="2" />
+      <node id="7882222383593919205" at="57,0,58,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="7882222383593919205" at="58,0,59,0" concept="3" trace="ID_phone_Regex" />
+      <node id="7882222383593919205" at="60,31,61,88" concept="4" />
+      <node id="7882222383593919205" at="65,63,66,103" concept="2" />
+      <node id="7882222383593919205" at="70,67,71,18" concept="2" />
+      <node id="7882222383593928490" at="76,0,77,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="7882222383593928490" at="77,0,78,0" concept="3" trace="ID_phone_length" />
+      <node id="7882222383593928490" at="79,32,80,89" concept="4" />
+      <node id="7882222383593928490" at="84,63,85,100" concept="2" />
+      <node id="7882222383593928490" at="89,67,90,18" concept="2" />
+      <node id="8742999790643036497" at="94,40,95,19" concept="4" />
+      <node id="8742999790643036497" at="99,0,100,0" concept="3" trace="capacity$TWvQ" />
+      <node id="8742999790643036497" at="100,0,101,0" concept="3" trace="phone$2oH5" />
+      <node id="8742999790643036502" at="41,0,44,0" concept="0" trace="Rule_Capacity_Positive#()V" />
+      <node id="7882222383593919205" at="60,0,63,0" concept="0" trace="Rule_phone_Regex#()V" />
+      <node id="7882222383593928490" at="79,0,82,0" concept="0" trace="Rule_phone_length#()V" />
+      <node id="8742999790643036497" at="94,0,97,0" concept="0" trace="Office_ConstraintRules#()V" />
+      <node id="8742999790643036502" at="45,0,49,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790643036502" at="50,0,54,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="7882222383593919205" at="64,0,68,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="7882222383593919205" at="69,0,73,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="7882222383593928490" at="83,0,87,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="7882222383593928490" at="88,0,92,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790643036497" at="31,0,36,0" concept="1" trace="getDeclaredRules#()Ljava/util/List;" />
+      <scope id="8742999790643036497" at="33,43,34,17" />
+      <scope id="8742999790643036502" at="41,37,42,94" />
+      <scope id="8742999790643036502" at="46,63,47,94" />
+      <scope id="8742999790643036502" at="51,67,52,18" />
+      <scope id="7882222383593919205" at="60,31,61,88" />
+      <scope id="7882222383593919205" at="65,63,66,103" />
+      <scope id="7882222383593919205" at="70,67,71,18" />
+      <scope id="7882222383593928490" at="79,32,80,89" />
+      <scope id="7882222383593928490" at="84,63,85,100" />
+      <scope id="7882222383593928490" at="89,67,90,18" />
+      <scope id="8742999790643036497" at="94,40,95,19" />
+      <scope id="8742999790643036502" at="41,0,44,0" />
+      <scope id="7882222383593919205" at="60,0,63,0" />
+      <scope id="7882222383593928490" at="79,0,82,0" />
+      <scope id="8742999790643036497" at="94,0,97,0" />
+      <scope id="8742999790643036502" at="45,0,49,0">
+        <var name="context" id="8742999790643036502" />
+      </scope>
+      <scope id="8742999790643036502" at="50,0,54,0">
+        <var name="context" id="8742999790643036502" />
+      </scope>
+      <scope id="7882222383593919205" at="64,0,68,0">
+        <var name="context" id="7882222383593919205" />
+      </scope>
+      <scope id="7882222383593919205" at="69,0,73,0">
+        <var name="context" id="7882222383593919205" />
+      </scope>
+      <scope id="7882222383593928490" at="83,0,87,0">
+        <var name="context" id="7882222383593928490" />
+      </scope>
+      <scope id="7882222383593928490" at="88,0,92,0">
+        <var name="context" id="7882222383593928490" />
+      </scope>
+      <scope id="8742999790643036497" at="31,0,36,0" />
+      <unit id="8742999790643036497" at="98,0,102,0" name="unimodel.constraints.Office_ConstraintRules$PROPS" />
+      <unit id="8742999790643036502" at="37,0,55,0" name="unimodel.constraints.Office_ConstraintRules$Rule_Capacity_Positive" />
+      <unit id="7882222383593919205" at="56,0,74,0" name="unimodel.constraints.Office_ConstraintRules$Rule_phone_Regex" />
+      <unit id="7882222383593928490" at="75,0,93,0" name="unimodel.constraints.Office_ConstraintRules$Rule_phone_length" />
+      <unit id="8742999790643036497" at="22,0,103,0" name="unimodel.constraints.Office_ConstraintRules" />
+    </file>
+    <file name="Office_ConstraintsFeedback.java">
+      <node id="8742999790643036497" at="20,0,21,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790643036501" at="25,73,26,102" concept="2" />
+      <node id="7882222383593919203" at="32,73,33,102" concept="2" />
+      <node id="7882222383593928488" at="39,73,40,99" concept="2" />
+      <node id="8742999790643036497" at="44,0,45,0" concept="3" trace="PROVIDERS" />
+      <node id="8742999790643036497" at="46,39,47,19" concept="4" />
+      <node id="8742999790643036497" at="52,58,53,30" concept="2" />
+      <node id="8742999790643036497" at="46,0,49,0" concept="0" trace="Office_ConstraintsFeedback#()V" />
+      <node id="8742999790643036501" at="23,0,28,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="7882222383593919203" at="30,0,35,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="7882222383593928488" at="37,0,42,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="8742999790643036497" at="50,0,55,0" concept="1" trace="getDeclaredProviders#()Ljava/util/stream/Stream;" />
+      <node id="8742999790643036501" at="22,0,29,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_5aohkc_a" />
+      <node id="7882222383593919203" at="29,0,36,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_5aohkc_b" />
+      <node id="7882222383593928488" at="36,0,43,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_5aohkc_c" />
+      <scope id="8742999790643036501" at="25,73,26,102" />
+      <scope id="7882222383593919203" at="32,73,33,102" />
+      <scope id="7882222383593928488" at="39,73,40,99" />
+      <scope id="8742999790643036497" at="46,39,47,19" />
+      <scope id="8742999790643036497" at="52,58,53,30" />
+      <scope id="8742999790643036497" at="46,0,49,0" />
+      <scope id="8742999790643036501" at="23,0,28,0">
+        <var name="context" id="8742999790643036501" />
+      </scope>
+      <scope id="7882222383593919203" at="30,0,35,0">
+        <var name="context" id="7882222383593919203" />
+      </scope>
+      <scope id="7882222383593928488" at="37,0,42,0">
+        <var name="context" id="7882222383593928488" />
+      </scope>
+      <scope id="8742999790643036497" at="50,0,55,0" />
+      <unit id="8742999790643036501" at="22,111,28,3" name="unimodel.constraints.Office_ConstraintsFeedback$1" />
+      <unit id="7882222383593919203" at="29,111,35,3" name="unimodel.constraints.Office_ConstraintsFeedback$2" />
+      <unit id="7882222383593928488" at="36,111,42,3" name="unimodel.constraints.Office_ConstraintsFeedback$3" />
+      <unit id="8742999790643036497" at="19,0,56,0" name="unimodel.constraints.Office_ConstraintsFeedback" />
+    </file>
+  </root>
+  <root nodeRef="r:18f26838-7640-4eda-91b6-ad750b54a45f(unimodel.constraints)/8742999790643042702">
+    <file name="Person_ConstraintRules.java">
+      <node id="8742999790643042702" at="23,0,24,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790643042707" at="25,0,26,0" concept="3" trace="check_id8742999790643042707" />
+      <node id="8742999790643063996" at="26,0,27,0" concept="3" trace="check_id8742999790643063996" />
+      <node id="8742999790643042702" at="28,0,29,0" concept="3" trace="RULES" />
+      <node id="8742999790643042702" at="32,43,33,17" concept="2" />
+      <node id="8742999790643042707" at="37,0,38,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="8742999790643042707" at="38,0,39,0" concept="3" trace="ID_Age_Range" />
+      <node id="8742999790643042707" at="40,29,41,86" concept="4" />
+      <node id="8742999790643042707" at="45,63,46,171" concept="2" />
+      <node id="8742999790643042707" at="50,67,51,18" concept="2" />
+      <node id="8742999790643063996" at="56,0,57,0" concept="3" trace="SOURCE_NODE_REF" />
+      <node id="8742999790643063996" at="57,0,58,0" concept="3" trace="ID_Fiscal_Code_Range" />
+      <node id="8742999790643063996" at="59,37,60,94" concept="4" />
+      <node id="8742999790643063996" at="64,63,65,106" concept="2" />
+      <node id="8742999790643063996" at="69,67,70,18" concept="2" />
+      <node id="8742999790643042702" at="74,40,75,19" concept="4" />
+      <node id="8742999790643042702" at="79,0,80,0" concept="3" trace="age$UdCu" />
+      <node id="8742999790643042702" at="80,0,81,0" concept="3" trace="fiscal_code$UjvR" />
+      <node id="8742999790643042707" at="40,0,43,0" concept="0" trace="Rule_Age_Range#()V" />
+      <node id="8742999790643063996" at="59,0,62,0" concept="0" trace="Rule_Fiscal_Code_Range#()V" />
+      <node id="8742999790643042702" at="74,0,77,0" concept="0" trace="Person_ConstraintRules#()V" />
+      <node id="8742999790643042707" at="44,0,48,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790643042707" at="49,0,53,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790643063996" at="63,0,67,0" concept="1" trace="check#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790643063996" at="68,0,72,0" concept="1" trace="appliesTo#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Z" />
+      <node id="8742999790643042702" at="30,0,35,0" concept="1" trace="getDeclaredRules#()Ljava/util/List;" />
+      <scope id="8742999790643042702" at="32,43,33,17" />
+      <scope id="8742999790643042707" at="40,29,41,86" />
+      <scope id="8742999790643042707" at="45,63,46,171" />
+      <scope id="8742999790643042707" at="50,67,51,18" />
+      <scope id="8742999790643063996" at="59,37,60,94" />
+      <scope id="8742999790643063996" at="64,63,65,106" />
+      <scope id="8742999790643063996" at="69,67,70,18" />
+      <scope id="8742999790643042702" at="74,40,75,19" />
+      <scope id="8742999790643042707" at="40,0,43,0" />
+      <scope id="8742999790643063996" at="59,0,62,0" />
+      <scope id="8742999790643042702" at="74,0,77,0" />
+      <scope id="8742999790643042707" at="44,0,48,0">
+        <var name="context" id="8742999790643042707" />
+      </scope>
+      <scope id="8742999790643042707" at="49,0,53,0">
+        <var name="context" id="8742999790643042707" />
+      </scope>
+      <scope id="8742999790643063996" at="63,0,67,0">
+        <var name="context" id="8742999790643063996" />
+      </scope>
+      <scope id="8742999790643063996" at="68,0,72,0">
+        <var name="context" id="8742999790643063996" />
+      </scope>
+      <scope id="8742999790643042702" at="30,0,35,0" />
+      <unit id="8742999790643042702" at="78,0,82,0" name="unimodel.constraints.Person_ConstraintRules$PROPS" />
+      <unit id="8742999790643042707" at="36,0,54,0" name="unimodel.constraints.Person_ConstraintRules$Rule_Age_Range" />
+      <unit id="8742999790643063996" at="55,0,73,0" name="unimodel.constraints.Person_ConstraintRules$Rule_Fiscal_Code_Range" />
+      <unit id="8742999790643042702" at="22,0,83,0" name="unimodel.constraints.Person_ConstraintRules" />
+    </file>
+    <file name="Person_ConstraintsFeedback.java">
+      <node id="8742999790643042702" at="20,0,21,0" concept="3" trace="CONCEPT" />
+      <node id="8742999790643042706" at="25,73,26,119" concept="2" />
+      <node id="8742999790643063994" at="32,73,33,108" concept="2" />
+      <node id="8742999790643042702" at="37,0,38,0" concept="3" trace="PROVIDERS" />
+      <node id="8742999790643042702" at="39,39,40,19" concept="4" />
+      <node id="8742999790643042702" at="45,58,46,30" concept="2" />
+      <node id="8742999790643042702" at="39,0,42,0" concept="0" trace="Person_ConstraintsFeedback#()V" />
+      <node id="8742999790643042706" at="23,0,28,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="8742999790643063994" at="30,0,35,0" concept="1" trace="yieldMessage#(Ljetbrains/mps/core/aspects/constraints/rules/kinds/ContainmentContext;)Ljetbrains/mps/core/aspects/feedback/messages/MessageProvider/Msg;" />
+      <node id="8742999790643042702" at="43,0,48,0" concept="1" trace="getDeclaredProviders#()Ljava/util/stream/Stream;" />
+      <node id="8742999790643042706" at="22,0,29,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_3jc2rc_a" />
+      <node id="8742999790643063994" at="29,0,36,0" concept="3" trace="MSGPROVIDER_WhenConstraintRuleFails_3jc2rc_b" />
+      <scope id="8742999790643042706" at="25,73,26,119" />
+      <scope id="8742999790643063994" at="32,73,33,108" />
+      <scope id="8742999790643042702" at="39,39,40,19" />
+      <scope id="8742999790643042702" at="45,58,46,30" />
+      <scope id="8742999790643042702" at="39,0,42,0" />
+      <scope id="8742999790643042706" at="23,0,28,0">
+        <var name="context" id="8742999790643042706" />
+      </scope>
+      <scope id="8742999790643063994" at="30,0,35,0">
+        <var name="context" id="8742999790643063994" />
+      </scope>
+      <scope id="8742999790643042702" at="43,0,48,0" />
+      <unit id="8742999790643042706" at="22,111,28,3" name="unimodel.constraints.Person_ConstraintsFeedback$1" />
+      <unit id="8742999790643063994" at="29,111,35,3" name="unimodel.constraints.Person_ConstraintsFeedback$2" />
+      <unit id="8742999790643042702" at="19,0,49,0" name="unimodel.constraints.Person_ConstraintsFeedback" />
+    </file>
+  </root>
+</debug-info>
+

@@ -1,0 +1,172 @@
+-- @path MM1=/Unimodel2Webapp/unimodel.ecore
+-- @path MM2=/Unimodel2Webapp/unimodel_webapp.ecore
+
+module Unimodel2Webapp;
+create OUT : MM2 from IN1 : MM1;
+
+
+---Return all the users in the system
+helper context MM1!University def: getAllUsers() : Sequence(MM1!Person) = MM1!Person.allInstances()->asSequence();
+---Return all the building in the system
+helper context MM1!University def: getAllBuilding() : Sequence(MM1!Building) = MM1!Building.allInstances()->asSequence();
+---Return all rooms of a floor
+helper context MM1!Floor def : getAllRoomOfFloor() : Sequence(MM1!Room) = MM1!Room.allInstances()->asSequence();
+---Return all loans of a user
+helper context MM1!Person def: getAllLoansOfUser(): Sequence(MM1!Loan)= if self.library->oclIsUndefined() then Sequence {} else self.library.loans->select(c|c.person.name = self.name)->collect(i|i) endif;
+---Return all books of a user
+helper context MM1!Person def: getAllBooksOfUser(): Sequence(MM1!Book)= if self.library->oclIsUndefined() then Sequence {} else self.library.loans->select(c|c.person.name = self.name)->collect(i|i.book) endif;
+		
+-- RULES DEFINITION --
+-- ----------------	--
+
+rule University2Webapp {
+	from
+		s : MM1!University
+	to
+		t: MM2!Application(
+				name <- s.name,
+				Description <- y,
+				users <- s.getAllUsers(),
+				Department_Page <- s.getAllBuilding()
+			),
+		y: MM2!Description(
+ 				chancellor <- s.chancellor,
+				description <- s.description
+			)
+}
+
+
+rule Person2User{
+	from
+		s: MM1!Person
+	to
+		t: MM2!User(
+			name <- s.name,
+			username <- s.fiscal_code,
+			age <- s.age,
+			badge <- s.badge,
+			category <- s.category,
+			loans <- s.getAllLoansOfUser(),
+			books <- s.getAllBooksOfUser()
+		)
+}
+
+rule Building2Building{
+	from
+	  	s: MM1!Building
+	to
+		t: MM2!Building(
+			name <- s.name,
+			info <- s.address,
+			description <- s.description,
+			map_section <-s.floors,
+			library_page <- s.library
+		)
+
+}
+
+rule Address2Info{
+	from
+		s: MM1!Address
+	to
+	 	t: MM2!Info(
+			country <- s.country,
+			state <- s.state,
+			city <- s.city,
+			postcode <- s.post_code,
+			street <- s.street,
+			civic <- s.civic,
+			phone <- s.phone,
+			id <- s.id
+		)
+}
+
+
+
+rule Library2LPage{
+	from
+		s: MM1!Library
+	to
+		t: MM2!Library(
+			name <- s.name,
+			computers <- s.computers,
+			workstation <- s.workstations,
+			books <- s.books,
+			loans <- s.loans
+		)
+	}
+
+rule Book2Book{
+	from
+		s: MM1!Book
+	to
+		t: MM2!Book(
+			name <- s.name,
+			quantity <- s.quantity,
+			ISBN <- s.ISBN,
+			author <- s.author,
+			loans <- s.loans
+		)
+}
+
+rule Loan2Loan{
+	from
+		s: MM1!Loan
+	to
+		t: MM2!Loan(
+			date <- s.date,
+			book <- s.book,
+			user <- s.person
+		)
+}
+
+
+rule Floor2MSection{
+	from
+		s: MM1!Floor
+	to
+		t: MM2!Map_Section(
+			number <- s.number,	
+			number_bathrooms <- s.bathrooms,
+			room <- s.rooms
+		)
+}
+ 
+rule Room2Room{
+	from
+		s: MM1!Room
+	to
+		t: MM2!Room(
+			dimension <- s.dimension,
+			sockets <- s.sockets,
+			name <- s.name
+		)
+}
+
+rule Office2Office extends Room2Room{
+	from 
+		s: MM1!Office
+	to
+		t: MM2!Office(
+			name <- s.name,
+			capacity <- s.capacity,
+			type <- s.type,
+			person_in_office <- s.person_in_office,
+			office_info <- s.office_address,
+			phone <- s.phone
+		)
+}
+
+rule Class2Class extends Room2Room{
+	from 
+		s: MM1!Class
+	to
+		t: MM2!Class(
+		seats <- s.seats,
+		number_computers <- s.computers,
+		number_blackboards <- s.blackboards,
+		number_speakers <- s.speakers
+		)
+}
+
+
