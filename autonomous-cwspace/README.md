@@ -1,5 +1,7 @@
 # Autonomous Coworking Space
 
+Project for *Software Engineering for Autonomous Systems* at the University of L'Aquila (UnivAQ).
+
 An autonomic system that monitors a coworking space, detects energy anomalies, and continuously self-adapts using a **MAPE-K feedback loop** deployed as Docker containers. The entire managing system communicates over MQTT and stores time-series data in InfluxDB.
 
 
@@ -230,3 +232,10 @@ After startup:
 - Architecture & component diagrams: [Documentation/Diagrams/](Documentation/Diagrams/)
 - Result figures: [Documentation/Images/](Documentation/Images/)
 
+## Author
+
+- [Gianluca Rea](https://github.com/gianlucarea)
+
+## License
+
+MIT, see [LICENSE](LICENSE).
